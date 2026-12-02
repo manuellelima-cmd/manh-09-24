@@ -1,0 +1,15 @@
+1. Linha 1: Antes do comando fuction tem que colocar primeiro o async
+
+2. Linha 2: ID está escrito com letra maiúscula. O correto é id
+
+3. Linha 5: Falta colocar await antes do fetch(url)
+
+4. Linha 7: A condição está invertida. O correto é if (!resposta.ok)
+
+5. Linha 11: Falta colocar await e os parênteses em resposta.json()
+
+6. Linha 13: post.titulo está incorreto. O correto é post.title
+
+7. Linha 17: Falta declarar a variável no catch. O correto é catch 
+
+8. Linha 2,8,13,16 : estao apenas com uma '.correto é ""  
